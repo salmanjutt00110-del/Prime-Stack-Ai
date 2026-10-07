@@ -290,7 +290,7 @@ export const productFaqs = {
     faqs: [
       {
         question: "Muse AI Video Generator price in Pakistan?",
-        answer: "Muse AI Video Generator Prime Tools Hub pe sirf 3,000 PKR ($12) mein available hai with massive 1 Billion Tokens. Ye Veo 3 competitor level model hai jo single prompt se 30+ minute ki long-form cinematic HD videos banata hai."
+        answer: "Muse AI Video Generator Prime Tools Hub pe sirf 1,499 PKR ($6) mein available hai with massive 1 Billion Tokens. Ye Veo 3 competitor level model hai jo single prompt se 30+ minute ki long-form cinematic HD videos banata hai."
       },
       {
         question: "What are the account requirements for Muse AI?",
@@ -310,7 +310,7 @@ export const productFaqs = {
       },
       {
         question: "How to order Muse AI on WhatsApp?",
-        answer: "Simply 'Order Now' ya 'Buy on WhatsApp' pe click karein → Pay 3,000 PKR via JazzCash, EasyPaisa, SadaPay, ya Bank Transfer → 15 minutes mein setup and account delivery complete ho jati hai."
+        answer: "Simply 'Order Now' ya 'Buy on WhatsApp' pe click karein → Pay 1,499 PKR via JazzCash, EasyPaisa, SadaPay, ya Bank Transfer → 15 minutes mein setup and account delivery complete ho jati hai."
       }
     ]
   },

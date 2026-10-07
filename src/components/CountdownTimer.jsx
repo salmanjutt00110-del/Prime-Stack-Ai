@@ -2,8 +2,8 @@ import { useState, useEffect } from "react";
 import { Flame } from "lucide-react";
 
 export default function CountdownTimer({
-  targetPrice = "3,000 PKR ($12)",
-  futurePrice = "4,500 PKR ($18)",
+  targetPrice = "1,499 PKR ($6)",
+  futurePrice = "3,000 PKR ($12)",
   compact = false,
 }) {
   const [timeLeft, setTimeLeft] = useState({ hours: 23, minutes: 54, seconds: 30 });

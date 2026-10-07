@@ -52,7 +52,7 @@ export const LOGO = {
 
 // Hero showcase products (first: $5, second: $3, all in USD)
 export const HERO_PRODUCTS = [
-  { id: "muse-ai", name: "Muse AI Video Generator", tag: "🚀 30+ Min Videos · 1B Tokens", duration: "1 Billion Tokens", price: "$12", oldPrice: "$18", description: "🎬 Create 30+ Minute Full-Length Cinematic Videos with One Prompt! Veo 3 competitor level model with 1 Billion generation tokens for 3,000 PKR / $12.", tagline: "Create 30+ Minute HD Videos with One Prompt · 1 Billion Tokens · Veo 3 Competitor.", stock: "6", logo: BRAND.muse, color: "#0062FF", color2: "#38BDF8", particle: "#60A5FA", hasTimer: true },
+  { id: "muse-ai", name: "Muse AI Video Generator", tag: "🚀 30+ Min Videos · 1B Tokens", duration: "1 Billion Tokens", price: "$6", oldPrice: "$12", description: "🎬 Create 30+ Minute Full-Length Cinematic Videos with One Prompt! Veo 3 competitor level model with 1 Billion generation tokens for 1,499 PKR / $6.", tagline: "Create 30+ Minute HD Videos with One Prompt · 1 Billion Tokens · Veo 3 Competitor.", stock: "6", logo: BRAND.muse, color: "#0062FF", color2: "#38BDF8", particle: "#60A5FA", hasTimer: true },
   { id: "gemini-pro-18", name: "Google Gemini Pro", tag: "⚠️ Last Day: 2,999 PKR", duration: "18 Months", price: "$12", oldPrice: "$20", description: "🔥 LAST DAY OFFER · EXTREMELY LIMITED STOCK: Official Google Gemini Pro AI on your personal Gmail for 18 Months. 5TB cloud storage, 2M context window, advanced AI image & Veo video generation for 2,999 PKR / $12 (Regular $20).", tagline: "Ending Today · Only 2 Left! 18 Months Gemini Pro on your Gmail · 5TB cloud storage & Veo AI.", stock: "2", logo: BRAND.gemini, color: "#4285F4", color2: "#8B5CF6", particle: "#60A5FA", hasTimer: true },
   { id: "veo-31-ultra", name: "Google VEO 3.1 Ultra", tag: "🚀 Official Semi-Private", duration: "20 Days Warranty", price: "$5", oldPrice: "$8", description: "🚀 Official Semi-Private Access to Google VEO 3.1 Ultra! Features Unlimited Video Generation (Low Priority 0 Credit Model) & Unlimited Image Generation directly on your Gmail without extension or portal required.", tagline: "Official Google AI Ultra Plan with Unlimited Video & Image Generation on your Gmail.", stock: "5", logo: BRAND.veo, color: "#4285F4", color2: "#EA4335", particle: "#60A5FA" },
   { id: "ms-office-365-1y", name: "Microsoft Office 365 Plus", tag: "📦 1 Year · 1TB Cloud", duration: "1 Year", price: "$3", oldPrice: "$5", description: "Microsoft Office 365 Plus – 1 Month (Guaranteed) + 11 Months (GIFT) Subscription. Includes Word, Excel, PowerPoint, OneNote, Forms & 1TB OneDrive Cloud Storage for up to 5 Windows PCs.", tagline: "Word, Excel, PowerPoint & 1TB OneDrive for up to 5 Windows PCs.", stock: "10", logo: BRAND.office, color: "#EA3E23", color2: "#D83B01", particle: "#F25022" },
@@ -78,15 +78,15 @@ export const ALL_PRODUCTS = [
     id: "muse-ai",
     name: "Muse AI Video Generator",
     duration: "1 Billion Tokens",
-    price: "$12",
-    oldPrice: "$18",
+    price: "$6",
+    oldPrice: "$12",
     stock: "6",
     color: "#0062FF",
     logo: BRAND.muse,
     flyer: "/muse-flyer.jpg",
     tag: "🚀 30+ Min Videos · 1B Tokens",
     tagline: "Create 30+ Minute HD Videos with One Prompt · 1 Billion Tokens · Veo 3 Competitor Level.",
-    description: "🎬 Create 30+ Minute Full-Length Cinematic Videos with One Single Prompt! Muse AI is a groundbreaking Veo 3 competitor level AI video model loaded with 1 Billion generation tokens. Produce 30 to 45+ minute coherent videos, high-quality HD rendering, and instant workflow for 3,000 PKR / $12 only.",
+    description: "🎬 Create 30+ Minute Full-Length Cinematic Videos with One Single Prompt! Muse AI is a groundbreaking Veo 3 competitor level AI video model loaded with 1 Billion generation tokens. Produce 30 to 45+ minute coherent videos, high-quality HD rendering, and instant workflow for 1,499 PKR / $6 only.",
     hasTimer: true,
     features: [
       "Create 30+ Minute Videos With One Prompt",
@@ -122,14 +122,14 @@ export const ALL_PRODUCTS = [
     ],
     warrantyNote: "1 Billion Tokens · 4-5y Gmail + 3-4y FB Required",
     seo: {
-      titleTag: "Muse AI Video Generator Price in Pakistan — 3,000 PKR | PrimeToolsHub",
-      metaDescription: "Buy Muse AI Video Generator for 3,000 PKR ($12). Create 30+ min HD videos with one prompt. 1 Billion tokens, Veo 3 competitor level with instant WhatsApp delivery.",
+      titleTag: "Muse AI Video Generator Price in Pakistan — 1,499 PKR | PrimeToolsHub",
+      metaDescription: "Buy Muse AI Video Generator for 1,499 PKR ($6). Create 30+ min HD videos with one prompt. 1 Billion tokens, Veo 3 competitor level with instant WhatsApp delivery.",
       h1: "Muse AI Video Generator — Create 30+ Min Videos with One Prompt",
       primaryKeyword: "muse ai video price in pakistan",
       secondaryKeywords: [
         "muse ai in pakistan",
         "buy muse ai pakistan",
-        "muse ai 3000 pkr",
+        "muse ai 1499 pkr",
         "muse ai video generator",
         "create 30 minute videos one prompt",
         "veo 3 competitor muse",
@@ -139,7 +139,7 @@ export const ALL_PRODUCTS = [
     },
     seoGuide: {
       heading: "Complete Guide: Muse AI Long-Form Video Generation (1 Billion Tokens)",
-      subheading: "Everything you need to know about Muse AI — the Veo 3 competitor creating 30+ minute cinematic videos with a single prompt for only 3,000 PKR.",
+      subheading: "Everything you need to know about Muse AI — the Veo 3 competitor creating 30+ minute cinematic videos with a single prompt for only 1,499 PKR.",
       sections: [
         {
           title: "What is Muse AI Video Generator?",
@@ -151,7 +151,7 @@ export const ALL_PRODUCTS = [
         },
         {
           title: "Massive 1 Billion Generation Tokens",
-          content: "With 1,000,000,000 tokens included at only 3,000 PKR ($12), creators get unprecedented value to test, generate, and export dozens of long-form video projects and high-resolution concept art without worrying about token exhaustion."
+          content: "With 1,000,000,000 tokens included at only 1,499 PKR ($6), creators get unprecedented value to test, generate, and export dozens of long-form video projects and high-resolution concept art without worrying about token exhaustion."
         },
         {
           title: "Account Requirements & Smooth Setup",
@@ -162,7 +162,7 @@ export const ALL_PRODUCTS = [
         title: "Muse AI vs Other AI Video Generators",
         headers: ["Feature / Metric", "Muse AI", "Google Veo 3", "Runway Gen-3 / Sora"],
         rows: [
-          ["Price in Pakistan", "3,000 PKR ($12)", "$5 - $20+", "Expensive Monthly Sub"],
+          ["Price in Pakistan", "1,499 PKR ($6)", "$5 - $20+", "Expensive Monthly Sub"],
           ["Video Duration", "30+ Minutes / Prompt", "Short / Medium Clips", "4s – 10s per generation"],
           ["Token Allocation", "1 Billion Tokens", "Credit-Based Tier", "Limited Monthly Credits"],
           ["Quality Standard", "HD Veo 3 Competitor Level", "Cinematic Google Quality", "Variable Motion Quality"],

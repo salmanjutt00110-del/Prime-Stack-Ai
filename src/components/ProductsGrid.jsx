@@ -185,7 +185,7 @@ export default function ProductsGrid() {
             <div>
               <div className="flex items-center gap-2 mb-1.5 flex-wrap">
                 <span className="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-blue-500/25 text-blue-200 border border-blue-400/50 animate-pulse">
-                  ⚡ 24-HOUR DEAL · 3,000 PKR ($12)
+                  ⚡ 24-HOUR DEAL · 1,499 PKR ($6)
                 </span>
                 <span className="text-xs font-bold text-amber-300">🔥 Veo 3 Competitor Level</span>
                 <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-purple-500/20 text-purple-200 border border-purple-400/40">
@@ -196,7 +196,7 @@ export default function ProductsGrid() {
                 Muse AI Video Generator — 30+ Min Videos With One Prompt!
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 mt-1 font-body max-w-2xl leading-relaxed">
-                Create full-length 30+ to 45+ minute coherent cinematic HD videos with a single prompt. 1 Billion Tokens included for <strong className="text-white">Only 3,000 PKR / $12</strong> <span className="line-through text-slate-400">($18 / Rs. 4,500)</span>.
+                Create full-length 30+ to 45+ minute coherent cinematic HD videos with a single prompt. 1 Billion Tokens included for <strong className="text-white">Only 1,499 PKR / $6</strong> <span className="line-through text-slate-400">($12 / Rs. 3,000)</span>.
               </p>
               <div className="mt-2.5 flex items-center gap-3 text-[11px] text-slate-300 flex-wrap">
                 <span className="flex items-center gap-1 text-cyan-300 font-semibold">
@@ -215,7 +215,7 @@ export default function ProductsGrid() {
           </div>
 
           <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0 w-full md:w-auto relative z-10">
-            <CountdownTimer compact targetPrice="3,000 PKR ($12)" futurePrice="$18" />
+            <CountdownTimer compact targetPrice="1,499 PKR ($6)" futurePrice="$12" />
             <button
               onClick={(e) => {
                 e.stopPropagation();
@@ -223,7 +223,7 @@ export default function ProductsGrid() {
               }}
               className="w-full sm:w-auto px-6 py-3 rounded-xl font-display font-extrabold text-xs text-slate-950 bg-gradient-to-r from-[#00ff88] via-cyan-400 to-blue-400 hover:brightness-110 transition-all flex items-center justify-center gap-2 cursor-pointer shadow-[0_0_25px_rgba(0,255,136,0.35)] border border-white/20 min-h-[44px]"
             >
-              <span>Claim 3,000 PKR Deal</span>
+              <span>Claim 1,499 PKR Deal</span>
               <span className="group-hover:translate-x-1 transition-transform">→</span>
             </button>
           </div>

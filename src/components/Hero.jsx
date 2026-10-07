@@ -17,7 +17,7 @@ const OFFICIAL_LOGOS = [
 ];
 
 const SHOWCASE_BRANDS = [
-  { id: "muse-ai", name: "Muse AI Video Generator", tag: "🚀 30+ Min Videos · 1B Tokens · 3,000 PKR", logo: BRAND.muse, glow: "#0062FF" },
+  { id: "muse-ai", name: "Muse AI Video Generator", tag: "🚀 30+ Min Videos · 1B Tokens · 1,499 PKR", logo: BRAND.muse, glow: "#0062FF" },
   { id: "gemini-pro-18", name: "Gemini Pro", tag: "⚠️ Last Day · Only 2 Left", logo: BRAND.gemini, glow: "#4285F4" },
   { id: "chatgpt-plus-1m", name: "ChatGPT Plus", tag: "GPT-4o & Sora", logo: BRAND.chatgpt, glow: "#10A37F" },
   { id: "canva-pro-edu", name: "Canva Pro", tag: "Magic AI Studio", logo: BRAND.canva, glow: "#7D2AE8" },

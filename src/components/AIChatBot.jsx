@@ -21,7 +21,7 @@ const INITIAL_MESSAGES = [
 ];
 
 const SUGGESTIONS = [
-  "🚀 Muse AI 3,000 PKR deal kya hai?",
+  "🚀 Muse AI 1,499 PKR deal kya hai?",
   "💰 ChatGPT Plus price kya hai?",
   "⭐ Gemini Pro Last Day offer details?",
   "⚡ Delivery kitne minutes mein milti hai?",
@@ -33,11 +33,11 @@ function generateResponse(userMsg) {
   const query = userMsg.toLowerCase().trim();
 
   // Muse AI queries
-  if (query.includes("muse") || query.includes("30 minute") || query.includes("billion token") || query.includes("3000")) {
+  if (query.includes("muse") || query.includes("30 minute") || query.includes("billion token") || query.includes("1499") || query.includes("3000")) {
     return {
-      text: "🎬 **Muse AI Video Generator (Flagship Offer):**\n\n• Price: **Rs. 3,000 ($12)**\n• **1 Billion Generation Tokens Included**\n• Create **30+ to 45+ Minute Continuous Videos** with 1 single prompt!\n• Veo 3 Competitor Level Visual Quality & HD Rendering\n• Requirements: 4–5y old Gmail + 3–4y old Facebook account\n• Instant WhatsApp Delivery & Setup Support!",
+      text: "🎬 **Muse AI Video Generator (Flagship Offer):**\n\n• Price: **Rs. 1,499 ($6)**\n• **1 Billion Generation Tokens Included**\n• Create **30+ to 45+ Minute Continuous Videos** with 1 single prompt!\n• Veo 3 Competitor Level Visual Quality & HD Rendering\n• Requirements: 4–5y old Gmail + 3–4y old Facebook account\n• Instant WhatsApp Delivery & Setup Support!",
       ctaText: "Claim Muse AI Deal on WhatsApp",
-      ctaLink: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello Prime Tools Hub! I want to order Muse AI Video Generator for 3,000 PKR.")}`,
+      ctaLink: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello Prime Tools Hub! I want to order Muse AI Video Generator for 1,499 PKR.")}`,
     };
   }
 
@@ -124,7 +124,7 @@ function generateResponse(userMsg) {
 
   // General default response listing popular products
   return {
-    text: `🤖 **Prime Tools Hub Quick Catalog:**\n\n• **⭐ Muse AI (1B Tokens · 30+ Min):** Rs. 3,000\n• **ChatGPT Plus Premium (1m Warranty):** Rs. 2,199\n• **Google Gemini Pro 18m (Last Day):** Rs. 2,999\n• **Canva Pro 3 Years:** Rs. 279\n• **CapCut Pro:** Rs. 1,139\n• **Google Veo 3:** Rs. 2,999\n\nPayment via **JazzCash, EasyPaisa, Bank, USDT**. Delivery in 5–30 mins!`,
+    text: `🤖 **Prime Tools Hub Quick Catalog:**\n\n• **⭐ Muse AI (1B Tokens · 30+ Min):** Rs. 1,499\n• **ChatGPT Plus Premium (1m Warranty):** Rs. 2,199\n• **Google Gemini Pro 18m (Last Day):** Rs. 2,999\n• **Canva Pro 3 Years:** Rs. 279\n• **CapCut Pro:** Rs. 1,139\n• **Google Veo 3:** Rs. 2,999\n\nPayment via **JazzCash, EasyPaisa, Bank, USDT**. Delivery in 5–30 mins!`,
     ctaText: "Order via WhatsApp →",
     ctaLink: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello Prime Tools Hub! I want to place an order.")}`,
   };

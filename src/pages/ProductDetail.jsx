@@ -332,8 +332,8 @@ export default function ProductDetail() {
             {/* 24-Hour Urgency Countdown Timer */}
             {(product.hasTimer || product.id === "muse-ai" || product.id === "gemini-pro-18") && (
               <CountdownTimer 
-                targetPrice={product.id === "muse-ai" ? "3,000 PKR ($12)" : (product.id === "gemini-pro-18" ? "2,999 PKR ($12)" : product.price)} 
-                futurePrice={product.id === "muse-ai" ? "4,500 PKR ($18)" : (product.id === "gemini-pro-18" ? "5,500 PKR ($20)" : product.oldPrice)} 
+                targetPrice={product.id === "muse-ai" ? "1,499 PKR ($6)" : (product.id === "gemini-pro-18" ? "2,999 PKR ($12)" : product.price)} 
+                futurePrice={product.id === "muse-ai" ? "3,000 PKR ($12)" : (product.id === "gemini-pro-18" ? "5,500 PKR ($20)" : product.oldPrice)} 
               />
             )}
           </motion.div>
