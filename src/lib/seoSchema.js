@@ -29,9 +29,6 @@ export function getProductCategory(product) {
   const id = (product.id || "").toLowerCase();
   const name = (product.name || "").toLowerCase();
 
-  if (id.includes("vpn") || name.includes("vpn") || id.includes("surfshark") || id.includes("nord")) {
-    return "VPN Services";
-  }
   if (id.includes("capcut") || id.includes("canva") || id.includes("tiktok") || name.includes("editing") || name.includes("design")) {
     return "Creator Tools";
   }
@@ -71,7 +68,7 @@ export function generateOrganizationSchema() {
       "caption": STORE_NAME
     },
     "image": LOGO_URL,
-    "description": "Pakistan & Global's #1 marketplace for genuine AI tools, creator accounts, VPNs, and digital subscriptions. Founded by Salman Jutt in 2022. Trusted by 5,000+ verified users.",
+    "description": "Pakistan & Global's #1 marketplace for genuine AI tools, creator accounts, productivity software, and digital subscriptions. Founded by Salman Jutt in 2022. Trusted by 5,000+ verified users.",
     "foundingDate": "2022",
     "aggregateRating": {
       "@type": "AggregateRating",
@@ -131,7 +128,7 @@ export function generateOnlineStoreSchema() {
     "url": `${DOMAIN}/`,
     "logo": LOGO_URL,
     "image": LOGO_URL,
-    "description": "Premium AI tools, ChatGPT Plus, Gemini Pro, Canva Pro, CapCut Pro, and VPN digital subscriptions with instant activation.",
+    "description": "Premium AI tools, ChatGPT Plus, Gemini Pro, Canva Pro, CapCut Pro, and productivity digital subscriptions with instant activation.",
     "priceRange": "$$",
     "currenciesAccepted": "USD",
     "paymentAccepted": "Credit Card, Debit Card, Crypto (USDT), Bank Transfer",
@@ -229,7 +226,7 @@ export function generateLocalBusinessSchema(cityName = "Lahore") {
     "@type": "LocalBusiness",
     "@id": `${DOMAIN}/#localbusiness-${cityName.toLowerCase()}`,
     "name": `${STORE_NAME} — ${cityName}`,
-    "description": `Buy ChatGPT Plus, Canva Pro, Gemini Pro & VPN subscriptions in ${cityName}, Pakistan. Instant WhatsApp delivery with full warranty.`,
+    "description": `Buy ChatGPT Plus, Canva Pro, Gemini Pro & AI subscriptions in ${cityName}, Pakistan. Instant WhatsApp delivery with full warranty.`,
     "url": `${DOMAIN}/${cityName.toLowerCase()}`,
     "telephone": CONTACT_PHONE,
     "email": CONTACT_EMAIL,
@@ -288,7 +285,7 @@ export function generateHowToSchema() {
         "@type": "HowToStep",
         "position": 1,
         "name": "Browse Products",
-        "text": "Visit primetoolshub.store and explore our catalog of ChatGPT Plus, Canva Pro, Gemini Pro, CapCut Pro, VPNs, and other AI tool subscriptions."
+        "text": "Visit primetoolshub.store and explore our catalog of ChatGPT Plus, Canva Pro, Gemini Pro, CapCut Pro, Figma Pro, and other AI tool subscriptions."
       },
       {
         "@type": "HowToStep",
@@ -365,7 +362,7 @@ export function generateProductSchema(product) {
   const sku = getProductSku(product);
   const category = getProductCategory(product);
   const productUrl = `${DOMAIN}/product/${product.id}`;
-  const isOutOfStock = product.stock === "0" || product.stock === 0 || String(product.stock).toLowerCase().includes("out of stock") || String(product.id).includes("grok");
+  const isOutOfStock = product.stock === "0" || product.stock === 0 || String(product.stock).toLowerCase().includes("out of stock") || String(product.id).includes("grok") || String(product.id).includes("gemini-pro-18");
 
   // Merchant Listing Policy Compliance
   const merchantReturnPolicy = {
@@ -578,7 +575,7 @@ export function generateFAQPageSchema() {
         "name": "How to buy ChatGPT Plus in Pakistan?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Order from us — we activate ChatGPT Plus on your email. No VPN or international credit card needed. Delivery within 15 minutes."
+          "text": "Order from us — we activate ChatGPT Plus on your email. No international credit card needed. Delivery within 15 minutes."
         }
       },
       {
@@ -595,14 +592,6 @@ export function generateFAQPageSchema() {
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Google Gemini Pro is Google's flagship AI with 2M context window, 5TB cloud storage, and Veo video generation. We activate it on your personal Gmail for 18 months."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Is VPN subscription safe? Will my IP leak?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Both Surfshark and NordVPN are industry-leading VPN providers with military-grade encryption, no-log policy, and kill switch. Your privacy is 100% protected."
         }
       },
       {

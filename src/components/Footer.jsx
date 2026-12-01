@@ -29,7 +29,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-xs text-slate-400 leading-relaxed font-body">
-              Pakistan's trusted digital tools marketplace since 2022. Delivering official ChatGPT Plus, Canva Pro, Gemini, CapCut &amp; VPNs with full warranty support.
+              Pakistan's trusted digital tools marketplace since 2022. Delivering official ChatGPT Plus, Canva Pro, Gemini, CapCut &amp; productivity suites with full warranty support.
             </p>
             <div className="flex items-center gap-3 pt-2">
               <a
@@ -102,7 +102,6 @@ export default function Footer() {
               <li><a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" className="hover:text-slate-300 transition-colors">Google Gemini ↗</a></li>
               <li><a href="https://www.canva.com/" target="_blank" rel="noopener noreferrer" className="hover:text-slate-300 transition-colors">Canva Design ↗</a></li>
               <li><a href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer" className="hover:text-slate-300 transition-colors">CapCut Editor ↗</a></li>
-              <li><a href="https://surfshark.com/" target="_blank" rel="noopener noreferrer" className="hover:text-slate-300 transition-colors">Surfshark VPN ↗</a></li>
             </ul>
           </div>
 

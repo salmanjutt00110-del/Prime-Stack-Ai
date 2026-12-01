@@ -31,6 +31,7 @@ const ContactPage = lazy(() => import('@/pages/ContactPage'));
 const CitySeoPage = lazy(() => import('@/pages/CitySeoPage'));
 const Blog = lazy(() => import('@/pages/Blog'));
 const BlogPost = lazy(() => import('@/pages/BlogPost'));
+const PartnersPage = lazy(() => import('@/pages/PartnersPage'));
 
 const AuthenticatedApp = ({ isLoaded }) => {
   const location = useLocation();
@@ -131,6 +132,14 @@ const AuthenticatedApp = ({ isLoaded }) => {
           element={
             <PageTransition>
               <Reviews />
+            </PageTransition>
+          }
+        />
+        <Route
+          path="/partners"
+          element={
+            <PageTransition>
+              <PartnersPage />
             </PageTransition>
           }
         />

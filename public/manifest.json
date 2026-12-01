@@ -1,7 +1,7 @@
 {
   "name": "Prime Tools Hub",
   "short_name": "Prime Tools",
-  "description": "Pakistan & Global's premier destination for genuine AI tools, creator accounts, VPNs, and digital subscriptions.",
+  "description": "Pakistan & Global's premier destination for genuine AI tools, creator accounts, productivity suites, and digital subscriptions.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#050505",

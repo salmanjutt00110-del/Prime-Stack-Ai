@@ -90,22 +90,6 @@ const getBrandTheme = (id = "", name = "") => {
       logoGradient: "radial-gradient(circle at 50% 50%, rgba(168,85,247,0.45) 0%, rgba(10,15,30,0.95) 75%)",
     };
   }
-  if (str.includes("nord")) {
-    return {
-      glow: "rgba(0, 96, 255, 0.85)",
-      bgGlow: "from-blue-600/35 via-blue-950/40 to-transparent",
-      logoRing: "border-blue-400/80 shadow-[0_0_30px_rgba(0,96,255,0.6)]",
-      logoGradient: "radial-gradient(circle at 50% 50%, rgba(0,96,255,0.5) 0%, rgba(7,14,30,0.98) 80%)",
-    };
-  }
-  if (str.includes("surfshark")) {
-    return {
-      glow: "rgba(0, 209, 178, 0.85)",
-      bgGlow: "from-teal-400/35 via-slate-900/40 to-transparent",
-      logoRing: "border-teal-400/80 shadow-[0_0_30px_rgba(0,209,178,0.6)]",
-      logoGradient: "radial-gradient(circle at 50% 50%, rgba(0,209,178,0.5) 0%, rgba(6,20,30,0.98) 80%)",
-    };
-  }
   if (str.includes("muse")) {
     return {
       glow: "rgba(0, 98, 255, 0.85)",
@@ -133,8 +117,7 @@ function ProductCardComponent({ product, index = 0, priority = false, onQuickVie
     product.stock === 0 ||
     String(product.stock).toLowerCase().includes("out of stock") ||
     String(product.id || "").toLowerCase().includes("grok") ||
-    String(product.id || "").toLowerCase().includes("surfshark") ||
-    String(product.name || "").toLowerCase().includes("surfshark");
+    String(product.id || "").toLowerCase().includes("gemini-pro-18");
 
   const pricing = {
     price: product.price,

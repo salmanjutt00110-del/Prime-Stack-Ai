@@ -33,7 +33,7 @@ const FAQS = [
   },
   {
     q: "ChatGPT Plus Pakistan mein kaise milega?",
-    a: "Humse order karein — hum aapki email par ChatGPT Plus activate karte hain. Koi VPN ya international card ki zaroorat nahi. 15 minute mein delivery ho jati hai.",
+    a: "Humse order karein — hum aapki email par ChatGPT Plus activate karte hain. Koi international card ya extra setup ki zaroorat nahi. 15 minute mein delivery ho jati hai.",
   },
   {
     q: "Canva Pro kitne mein milega?",
@@ -42,10 +42,6 @@ const FAQS = [
   {
     q: "Google Gemini Pro kya hai aur kaise kaam karta hai?",
     a: "Google Gemini Pro Google ka flagship AI model hai with 2M context window, 5TB cloud storage, aur Veo video generation. Hum isko aapke personal Gmail par activate karte hain 18 months ke liye.",
-  },
-  {
-    q: "VPN subscription safe hai? IP leak toh nahi hoga?",
-    a: "Surfshark aur NordVPN dono industry-leading VPN providers hain with military-grade encryption, no-log policy, aur kill switch. Aapki privacy 100% protected hai.",
   },
   {
     q: "Kya bulk orders ke liye discount milta hai?",

@@ -34,7 +34,6 @@ const FILTER_PILLS = [
   { id: "video", label: "CapCut & Video", keyword: "video" },
   { id: "coding", label: "Dev & Coding", keyword: "cursor" },
   { id: "productivity", label: "Productivity", keyword: "notion" },
-  { id: "vpn", label: "VPN & Security", keyword: "vpn" },
   { id: "agency", label: "Bulk Deals", keyword: "agency" },
 ];
 
@@ -81,8 +80,6 @@ export default function ProductsGrid() {
         matchesPill = ["chatgpt", "gemini", "veo", "lovable", "grok", "ai", "muse"].some(k => pCombined.includes(k));
       } else if (activeFilter === "gemini") {
         matchesPill = ["gemini", "veo", "google"].some(k => pCombined.includes(k));
-      } else if (activeFilter === "vpn") {
-        matchesPill = ["nord", "surfshark", "vpn"].some(k => pCombined.includes(k));
       } else if (activeFilter === "agency") {
         matchesPill = ["admin", "team", "seats", "invites", "challenge", "499"].some(k => pCombined.includes(k));
       }

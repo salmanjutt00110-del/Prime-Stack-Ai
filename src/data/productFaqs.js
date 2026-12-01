@@ -14,7 +14,7 @@ export const productFaqs = {
       },
       {
         question: "Is ChatGPT Plus available in Pakistan?",
-        answer: "Yes! While OpenAI doesn't directly sell in Pakistan due to payment restrictions, PrimeToolsHub provides official ChatGPT Plus access activated on your own email. No VPN or international credit card needed."
+        answer: "Yes! While OpenAI doesn't directly sell in Pakistan due to payment restrictions, PrimeToolsHub provides official ChatGPT Plus access activated on your own email. No international credit card needed."
       },
       {
         question: "Can I buy ChatGPT Plus with JazzCash or EasyPaisa?",
@@ -34,11 +34,11 @@ export const productFaqs = {
       },
       {
         question: "ChatGPT Plus kaise activate hoti hai Pakistan mein?",
-        answer: "Bohat aasan hai! PrimeToolsHub pe order karein, JazzCash ya EasyPaisa se payment karein, aur 15 minute mein WhatsApp pe apne email pe ChatGPT Plus activate ho jaegi. Koi VPN ya international card ki zarurat nahi."
+        answer: "Bohat aasan hai! PrimeToolsHub pe order karein, JazzCash ya EasyPaisa se payment karein, aur 15 minute mein WhatsApp pe apne email pe ChatGPT Plus activate ho jaegi. Koi international card ki zarurat nahi."
       },
       {
-        question: "Does ChatGPT Plus work in Pakistan without VPN?",
-        answer: "Yes, ChatGPT Plus works directly in Pakistan without any VPN. Once activated on your email, you can access it from any browser or the official OpenAI app on mobile."
+        question: "Does ChatGPT Plus work directly in Pakistan?",
+        answer: "Yes, ChatGPT Plus works directly in Pakistan on any local internet connection. Once activated on your email, you can access it from any browser or the official OpenAI app on mobile."
       },
       {
         question: "What is the warranty on ChatGPT Plus subscription?",
@@ -247,8 +247,8 @@ export const productFaqs = {
         answer: "Aapko 18 months ke liye official Google Gemini Pro (Advanced) access milta hai, 5TB Google One cloud storage (Gmail, Drive aur Photos ke liye), Imagen 3 image generation, Google Veo AI video generation credits, aur Google Workspace apps (Docs, Sheets, Slides) ke sath deep integration."
       },
       {
-        question: "Is Google Gemini available in Pakistan without VPN?",
-        answer: "Yes! Once Gemini Pro is activated on your Gmail by PrimeToolsHub, it works directly in Pakistan from any browser or mobile app without requiring any VPN or proxy. You can use it natively at gemini.google.com or on Android/iOS."
+        question: "Is Google Gemini directly available in Pakistan?",
+        answer: "Yes! Once Gemini Pro is activated on your Gmail by PrimeToolsHub, it works directly in Pakistan from any browser or mobile app on all local networks. You can use it natively at gemini.google.com or on Android/iOS."
       },
       {
         question: "How is Gemini Pro activated on my personal Gmail?",
@@ -357,122 +357,6 @@ export const productFaqs = {
       {
         question: "VEO 3 kaise use karo TikTok content ke liye?",
         answer: "VEO 3 se AI-generated video clips create karein, phir CapCut Pro mein edit karein (captions, effects, music add karein), aur TikTok pe upload karein. Pakistani creators ye workflow use kar ke viral content bana rahe hain."
-      }
-    ]
-  },
-
-  // ═══ Surfshark VPN ═══
-  "surfshark-vpn-1y": {
-    faqs: [
-      {
-        question: "Surfshark VPN price in Pakistan in PKR?",
-        answer: "Surfshark VPN 1-year plan Rs. 3,320 mein available hai PrimeToolsHub pe (regular price Rs. 3,899). Note: Currently this plan is out of stock. Check back soon or contact us on WhatsApp for alternatives like NordVPN."
-      },
-      {
-        question: "Surfshark VPN Pakistan mein legal hai?",
-        answer: "Haan, Pakistan mein VPN use karna legal hai. Surfshark privacy aur security ke liye use hota hai. PTA ne VPNs ban nahi kiye hain — sirf kuch services block hain jo VPN se accessible hoti hain."
-      },
-      {
-        question: "Surfshark se TikTok, YouTube access hota hai Pakistan mein?",
-        answer: "YouTube Pakistan mein bina VPN ke kaam karta hai. TikTok access ke liye Surfshark useful hai agar restricted ho. Surfshark se geo-blocked content bhi access ho jata hai."
-      },
-      {
-        question: "Surfshark VPN kitne devices pe chalta hai?",
-        answer: "Surfshark VPN unlimited devices pe simultaneously chalta hai! Ye market mein sab se generous device policy hai. Phone, laptop, tablet, smart TV — sab pe ek subscription se."
-      },
-      {
-        question: "Surfshark vs ExpressVPN Pakistan mein konsa better?",
-        answer: "Surfshark zyada affordable hai aur unlimited devices support karta hai. ExpressVPN thoda faster hai lekin expensive hai aur sirf 8 devices allow karta hai. Pakistani users ke liye Surfshark better value hai."
-      },
-      {
-        question: "Does Surfshark slow down internet speed?",
-        answer: "Surfshark minimal speed reduction karta hai — typically 10-15% slower. Pakistani internet pe (PTCL, StormFiber, Jazz 4G) pe normal browsing mein farq nahi pata. HD streaming smoothly chalta hai."
-      },
-      {
-        question: "Surfshark VPN kaise install karo Pakistan mein?",
-        answer: "PrimeToolsHub se buy karein → credentials ya redeem link milega WhatsApp pe → Surfshark app download karein (Play Store/App Store) → Login karein → Server select karein. 2 minute mein set up ho jata hai."
-      },
-      {
-        question: "Can I use Surfshark for streaming Netflix USA in Pakistan?",
-        answer: "Yes! Surfshark ka USA server connect kar ke Netflix USA, Disney+, Hulu, aur HBO Max access kar sakte hain Pakistan se. Dedicated streaming servers available hain."
-      },
-      {
-        question: "Surfshark VPN money-back guarantee hai?",
-        answer: "PrimeToolsHub 1-year warranty provide karta hai Surfshark VPN pe. Agar koi issue aaye toh WhatsApp pe contact karein — hum fix ya replace kar dein ge free mein."
-      },
-      {
-        question: "Surfshark ka subscription JazzCash se kaise lein?",
-        answer: "PrimeToolsHub pe Surfshark page visit karein → 'Buy on WhatsApp' click karein → JazzCash se Rs. 3,320 transfer karein → 15 minute mein activation credentials WhatsApp pe mil jaein gi."
-      }
-    ]
-  },
-  "surfshark-vpn-1m": {
-    faqs: [
-      {
-        question: "Surfshark VPN 1-month plan Pakistan mein kitne ka hai?",
-        answer: "Current pricing ke liye PrimeToolsHub pe Surfshark VPN 1-month product page check karein ya WhatsApp pe contact karein."
-      },
-      {
-        question: "1-month plan trial ke liye achha hai?",
-        answer: "Haan! 1-month plan perfect hai agar Surfshark VPN try karna ho. Full features milte hain — unlimited devices, all servers, aur kill switch."
-      },
-      {
-        question: "Kya 1-month plan mein sab servers available hain?",
-        answer: "Haan, 1-month plan mein 3200+ servers 100 countries mein available hain. Koi server restriction nahi hai."
-      },
-      {
-        question: "1-month baad auto-renew hota hai?",
-        answer: "Nahi, PrimeToolsHub pe koi auto-renewal nahi hoti. Subscription expire hone pe WhatsApp pe renew karwa sakte hain."
-      },
-      {
-        question: "Surfshark 1-month aur 1-year mein farq?",
-        answer: "Features same hain. 1-year plan cost-effective hai per month basis pe. 1-month plan flexibility deta hai agar short-term use karna ho."
-      }
-    ]
-  },
-
-  // ═══ NordVPN ═══
-  "nordvpn-3m": {
-    faqs: [
-      {
-        question: "NordVPN 3-month plan Pakistan mein kitne ka hai?",
-        answer: "NordVPN 3-month plan Rs. 1,599 mein available hai PrimeToolsHub pe. Ye redeem link activation hai — koi credit card ya signup ki zarurat nahi. 5500+ servers, double encryption, aur 3-month warranty included."
-      },
-      {
-        question: "NordVPN vs Surfshark Pakistan mein konsa better hai?",
-        answer: "NordVPN faster servers aur better security features rakhta hai (Double VPN, Onion over VPN). Surfshark unlimited devices allow karta hai. NordVPN 6 devices tak. Dono achhe hain — NordVPN security-focused users ke liye better hai."
-      },
-      {
-        question: "NordVPN redeem link kya hota hai?",
-        answer: "Redeem link ek activation URL hai jo NordVPN ne generate ki hai. Link pe click karein → account create karein → automatically 3 months activate ho jaein ge. Card ki zarurat nahi."
-      },
-      {
-        question: "NordVPN Pakistan mein kaise activate karein?",
-        answer: "PrimeToolsHub se buy karein → WhatsApp pe redeem link milega → Browser mein link open karein → NordVPN account create karein → App download karein → Login karein → Start!"
-      },
-      {
-        question: "NordVPN se Pakistan mein kya access kar sakte hain?",
-        answer: "NordVPN se Netflix USA, Disney+, BBC iPlayer, geo-blocked websites, aur restricted services access kar sakte hain. Privacy protection ke liye bhi best hai."
-      },
-      {
-        question: "NordVPN ki speed Pakistan mein kaisi hai?",
-        answer: "NordVPN consistently fast speeds deliver karta hai. Pakistan mein PTCL ya StormFiber pe 70-80% original speed maintain hoti hai. NordLynx protocol se speed aur bhi improve hoti hai."
-      },
-      {
-        question: "Kya NordVPN safe hai use karna?",
-        answer: "100% safe! NordVPN no-logs policy rakhta hai (independently audited), military-grade AES-256 encryption, kill switch, aur DNS leak protection. Privacy ke liye industry leader hai."
-      },
-      {
-        question: "NordVPN kitne devices pe chalta hai?",
-        answer: "NordVPN ek subscription se 6 devices pe simultaneously chalta hai. Phone, laptop, tablet, router sab pe install kar sakte hain."
-      },
-      {
-        question: "3-month plan khatam hone ke baad kya hoga?",
-        answer: "3 months ke baad subscription expire ho jaegi. Auto-renew nahi hogi. Renewal ke liye PrimeToolsHub pe WhatsApp karein — new redeem link provide karein ge."
-      },
-      {
-        question: "NordVPN JazzCash se kaise buy karein?",
-        answer: "WhatsApp pe message karein (+92-370-7020580) → NordVPN 3-month plan select karein → JazzCash se Rs. 1,599 transfer karein → Redeem link 15 minute mein WhatsApp pe mil jaegi."
       }
     ]
   },
@@ -652,7 +536,7 @@ export const productFaqs = {
       },
       {
         question: "Kya SuperGrok Pakistan mein kaam karta hai?",
-        answer: "Haan! SuperGrok X platform ke through accessible hai Pakistan mein. Koi VPN ki zarurat nahi hai."
+        answer: "Haan! SuperGrok X platform ke through directly accessible hai Pakistan mein."
       }
     ]
   },

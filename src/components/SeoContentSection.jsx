@@ -16,10 +16,10 @@ export default function SeoContentSection() {
             <span>Pakistan's #1 Digital AI Tools Marketplace</span>
           </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight mb-4">
-            Buy Genuine ChatGPT Plus, Canva Pro, Veo 3 &amp; VPN Subscriptions in Pakistan
+            Buy Genuine ChatGPT Plus, Canva Pro, Veo 3 &amp; AI Tools in Pakistan
           </h2>
           <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-            Prime Tools Hub is Pakistan's premier online marketplace for instant digital AI tool access, creator accounts, video editing subscriptions, and high-speed VPN services. Operating since 2022, we empower over 5,000+ Pakistani freelancers, digital marketers, agency owners, video editors, and students with official premium access at affordable PKR pricing.
+            Prime Tools Hub is Pakistan's premier online marketplace for instant digital AI tool access, creator accounts, video editing subscriptions, and productivity software. Operating since 2022, we empower over 5,000+ Pakistani freelancers, digital marketers, agency owners, video editors, and students with official premium access at affordable PKR pricing.
           </p>
         </div>
 
@@ -142,7 +142,7 @@ export default function SeoContentSection() {
               University students access ChatGPT Plus for research assistance, essay drafting, and coding homework. Software developers use Lovable AI and Cursor AI Pro for rapid prototyping and AI-assisted development. Digital marketing agencies purchase bulk subscriptions for their teams at our exclusive agency pricing — saving thousands of rupees monthly compared to retail pricing.
             </p>
             <p className="text-xs text-slate-400 leading-relaxed">
-              Privacy-conscious users across Pakistan rely on our Surfshark VPN and NordVPN subscriptions for encrypted browsing, geo-unblocking streaming services, and protecting sensitive data on public WiFi networks. Every subscription comes with our trademark instant WhatsApp delivery and full replacement warranty.
+              Teams and professionals across Pakistan also rely on our Microsoft Office 365 and Miro Lifetime workspace subscriptions for seamless cloud collaboration, document editing, and visual project planning. Every subscription comes with our trademark instant WhatsApp delivery and full replacement warranty.
             </p>
           </article>
 

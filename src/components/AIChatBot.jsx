@@ -53,9 +53,9 @@ function generateResponse(userMsg) {
   // Gemini queries
   if (query.includes("gemini") || query.includes("google ai")) {
     return {
-      text: "⚡ **Google Gemini Pro 18 Months (Last Day Offer):**\n\n• Price: **Rs. 2,999 ($12)** (Regular Rs. 5,500)\n• ⚠️ Ending Today · Only 2 slots left in stock!\n• 5TB Google One Cloud Storage\n• Advanced AI Image (Imagen 3) & Veo Video Generation\n• Activated directly on your personal Gmail account!",
-      ctaText: "Claim Gemini Deal on WhatsApp",
-      ctaLink: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello! I want to claim the Gemini Pro 18 Months Last Day offer (2,999 PKR).")}`,
+      text: "⚡ **Google Gemini Pro 18 Months:**\n\n• Status: **Currently Out of Stock** ❌\n• 5TB Google One Cloud Storage & Veo Video Generation\n• Inquiries and restock updates are available on WhatsApp!",
+      ctaText: "Check Restock on WhatsApp",
+      ctaLink: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello! When will Google Gemini Pro 18 Months be back in stock?")}`,
     };
   }
 
@@ -83,15 +83,6 @@ function generateResponse(userMsg) {
       text: "🚀 **Google VEO 3.1 Ultra:**\n\n• Price: **Rs. 2,999** (20 Days Warranty)\n• Unlimited Video & Image Generation\n• Direct Gmail activation, no extension required!",
       ctaText: "Order Veo 3 on WhatsApp",
       ctaLink: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello! I want to order Google Veo 3.1 Ultra.")}`,
-    };
-  }
-
-  // Surfshark / VPN queries
-  if (query.includes("surfshark") || query.includes("vpn") || query.includes("nord")) {
-    return {
-      text: "🛡️ **VPN Subscriptions:**\n\n• **NordVPN (3 Months):** Rs. 1,599 (In Stock)\n• **Surfshark VPN:** Currently Out of Stock ❌\n\nHigh-speed global servers with encrypted privacy!",
-      ctaText: "Inquire VPN on WhatsApp",
-      ctaLink: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello! I have a question about VPN subscriptions.")}`,
     };
   }
 

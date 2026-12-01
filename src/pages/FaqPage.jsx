@@ -54,7 +54,7 @@ const FAQS_DATA = [
   {
     category: "delivery",
     q: "How fast is product delivery after payment?",
-    a: "Most accounts (ChatGPT Plus, Gemini Pro, CapCut, Canva, VPNs) are delivered within 15 minutes of payment confirmation on WhatsApp."
+    a: "Most accounts (ChatGPT Plus, Gemini Pro, CapCut, Canva, Figma Pro) are delivered within 15 minutes of payment confirmation on WhatsApp."
   },
   {
     category: "delivery",
@@ -110,7 +110,7 @@ export default function FaqPage() {
       },
       generateWebPageSchema({
         name: "Frequently Asked Questions & Answers — Prime Tools Hub",
-        description: "Got questions about buying ChatGPT Plus, Canva Pro, Gemini, or VPNs in Pakistan? Read our comprehensive 25+ FAQ guide on pricing, delivery & replacement warranty.",
+        description: "Got questions about buying ChatGPT Plus, Canva Pro, Gemini, or CapCut Pro in Pakistan? Read our comprehensive 25+ FAQ guide on pricing, delivery & replacement warranty.",
         url: pageUrl,
         breadcrumbItems
       }),
@@ -122,7 +122,7 @@ export default function FaqPage() {
     <div className="min-h-screen bg-[#050505] text-slate-100 font-sans selection:bg-[#00ff88] selection:text-black">
       <SEOHead
         title="Frequently Asked Questions & Answers — Prime Tools Hub"
-        description="Got questions about buying ChatGPT Plus, Canva Pro, Gemini, or VPNs in Pakistan? Read our comprehensive 25+ FAQ guide on pricing, delivery & replacement warranty."
+        description="Got questions about buying ChatGPT Plus, Canva Pro, Gemini, or CapCut Pro in Pakistan? Read our comprehensive 25+ FAQ guide on pricing, delivery & replacement warranty."
         canonicalUrl={pageUrl}
         schemaJson={faqSchema}
       />

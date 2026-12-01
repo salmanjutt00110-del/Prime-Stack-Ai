@@ -110,32 +110,6 @@ export default function BrandLogo({ id = "", name = "", size = 48, className = "
     );
   }
 
-  // NordVPN
-  if (str.includes("nord")) {
-    return (
-      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" className={className}>
-        <circle cx="12" cy="12" r="12" fill="#0060FF" />
-        <path d="M12 5.5L17 17.5H13.8L12 12.5L10.2 17.5H7L12 5.5Z" fill="white" />
-      </svg>
-    );
-  }
-
-  // Surfshark VPN
-  if (str.includes("surfshark")) {
-    return (
-      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" className={className}>
-        <circle cx="12" cy="12" r="12" fill="#0EA5E9" />
-        <path
-          d="M6.5 16.5C6.5 16.5 9.5 12 12 12C14.5 12 17.5 16.5 17.5 16.5M12 6.5V12"
-          stroke="white"
-          strokeWidth="2.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-      </svg>
-    );
-  }
-
   // SuperGrok / Grok
   if (str.includes("grok") || str.includes("supergrok")) {
     return (

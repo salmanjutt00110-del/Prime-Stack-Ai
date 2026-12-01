@@ -37,10 +37,8 @@ function getProductsData() {
     else if (id.includes('capcut')) logoName = 'capcut.webp';
     else if (id.includes('canva')) logoName = 'canva.webp';
     else if (id.includes('grok')) logoName = 'supergrok.webp';
-    else if (id.includes('surfshark')) logoName = 'surfshark-vpn.webp';
     else if (id.includes('tiktok')) logoName = 'tiktok.webp';
     else if (id.includes('youtube')) logoName = 'youtube-premium.webp';
-    else if (id.includes('nord')) logoName = 'nord-vpn.webp';
     else if (id.includes('lovable')) logoName = 'lovable.webp';
     else if (id.includes('heygen')) logoName = 'heygen.webp';
     else if (id.includes('notion')) logoName = 'notion.webp';

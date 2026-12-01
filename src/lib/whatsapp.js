@@ -18,6 +18,10 @@ export function openWhatsApp(productName, duration, price) {
     alert("SuperGrok is currently Out of Stock. WhatsApp orders are temporarily disabled for this item.");
     return;
   }
+  if (productName && String(productName).toLowerCase().includes("gemini") && String(duration || "").includes("18")) {
+    alert("Google Gemini Pro (18 Months) is currently Out of Stock. WhatsApp orders are temporarily disabled for this item.");
+    return;
+  }
   const url = buildWhatsAppURL(productName, duration, price);
   window.open(url, "_blank");
 }

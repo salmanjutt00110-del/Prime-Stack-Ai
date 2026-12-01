@@ -5,10 +5,8 @@ import veoLogo from "../photo/veo-3.webp";
 import capcutLogo from "../photo/capcut.webp";
 import canvaLogo from "../photo/canva.webp";
 import grokLogo from "../photo/supergrok.webp";
-import surfsharkLogo from "../photo/surfshark-vpn.webp";
 import tiktokLogo from "../photo/tiktok.webp";
 import youtubePremiumLogo from "../photo/youtube-premium.webp";
-import nordVpnLogo from "../photo/nord-vpn.webp";
 import lovableLogo from "../photo/lovable.webp";
 import chatgptGoLogo from "../photo/chatgpt-go.webp";
 import heygenLogo from "../photo/heygen.webp";
@@ -30,10 +28,8 @@ const BRAND = {
   capcut: capcutLogo,
   canva: canvaLogo,
   grok: grokLogo,
-  surfshark: surfsharkLogo,
   tiktok: tiktokLogo,
   youtube: youtubePremiumLogo,
-  nord: nordVpnLogo,
   lovable: lovableLogo,
   chatgptGo: chatgptGoLogo,
   heygen: heygenLogo,
@@ -53,23 +49,20 @@ export const LOGO = {
 // Hero showcase products (first: $5, second: $3, all in USD)
 export const HERO_PRODUCTS = [
   { id: "muse-ai", name: "Muse AI Video Generator", tag: "🚀 30+ Min Videos · 1B Tokens", duration: "1 Billion Tokens", price: "$6", oldPrice: "$12", description: "🎬 Create 30+ Minute Full-Length Cinematic Videos with One Prompt! Veo 3 competitor level model with 1 Billion generation tokens for 1,499 PKR / $6.", tagline: "Create 30+ Minute HD Videos with One Prompt · 1 Billion Tokens · Veo 3 Competitor.", stock: "6", logo: BRAND.muse, color: "#0062FF", color2: "#38BDF8", particle: "#60A5FA", hasTimer: true },
-  { id: "gemini-pro-18", name: "Google Gemini Pro", tag: "⚠️ Last Day: 2,999 PKR", duration: "18 Months", price: "$12", oldPrice: "$20", description: "🔥 LAST DAY OFFER · EXTREMELY LIMITED STOCK: Official Google Gemini Pro AI on your personal Gmail for 18 Months. 5TB cloud storage, 2M context window, advanced AI image & Veo video generation for 2,999 PKR / $12 (Regular $20).", tagline: "Ending Today · Only 2 Left! 18 Months Gemini Pro on your Gmail · 5TB cloud storage & Veo AI.", stock: "2", logo: BRAND.gemini, color: "#4285F4", color2: "#8B5CF6", particle: "#60A5FA", hasTimer: true },
+  { id: "gemini-pro-18", name: "Google Gemini Pro", tag: "❌ Out of Stock", duration: "18 Months", price: "$12", oldPrice: "$20", description: "Official Google Gemini Pro AI on your personal Gmail for 18 Months with 5TB cloud storage & Veo AI — Currently Out of Stock.", tagline: "18 Months Gemini Pro on your Gmail · 5TB cloud storage & Veo AI (Out of Stock).", stock: "0", logo: BRAND.gemini, color: "#4285F4", color2: "#8B5CF6", particle: "#60A5FA", hasTimer: false },
   { id: "veo-31-ultra", name: "Google VEO 3.1 Ultra", tag: "🚀 Official Semi-Private", duration: "20 Days Warranty", price: "$5", oldPrice: "$8", description: "🚀 Official Semi-Private Access to Google VEO 3.1 Ultra! Features Unlimited Video Generation (Low Priority 0 Credit Model) & Unlimited Image Generation directly on your Gmail without extension or portal required.", tagline: "Official Google AI Ultra Plan with Unlimited Video & Image Generation on your Gmail.", stock: "5", logo: BRAND.veo, color: "#4285F4", color2: "#EA4335", particle: "#60A5FA" },
   { id: "ms-office-365-1y", name: "Microsoft Office 365 Plus", tag: "📦 1 Year · 1TB Cloud", duration: "1 Year", price: "$3", oldPrice: "$5", description: "Microsoft Office 365 Plus – 1 Month (Guaranteed) + 11 Months (GIFT) Subscription. Includes Word, Excel, PowerPoint, OneNote, Forms & 1TB OneDrive Cloud Storage for up to 5 Windows PCs.", tagline: "Word, Excel, PowerPoint & 1TB OneDrive for up to 5 Windows PCs.", stock: "10", logo: BRAND.office, color: "#EA3E23", color2: "#D83B01", particle: "#F25022" },
   { id: "capcut-pro-1m", name: "CapCut Pro (1 Month)", tag: "✂️ Pro Editing", duration: "1 Month", price: "$4", oldPrice: "$6", description: "CapCut Pro premium access with all pro editing features, premium effects, filters, templates, AI editing tools.", tagline: "All pro editing features, AI tools & export without watermark.", stock: "7", logo: BRAND.capcut, color: "#FE2C55", color2: "#25F4EE", particle: "#FE2C55" },
-  { id: "nordvpn-3m", name: "NordVPN 3 Months", tag: "🛡️ Single Device", duration: "3 Months", price: "$4", oldPrice: "$6", description: "3 Months NordVPN premium subscription single device via easy activation redeem link.", tagline: "3 Months fast redeem link activation without card required.", stock: "90", logo: BRAND.nord, color: "#0060FF", color2: "#8B5CF6", particle: "#60A5FA" },
   { id: "chatgpt-plus-20d", name: "ChatGPT Plus (20d)", tag: "💎 20 Days Warranty", duration: "20 Days Warranty", price: "$10", oldPrice: "$14", description: "ChatGPT Plus subscription with 20 Days replacement warranty. Fast delivery & full GPT-4o access.", tagline: "Official ChatGPT Plus access with 20 Days replacement warranty.", stock: "8", logo: BRAND.chatgpt, color: "#10A37F", color2: "#0D8A6D", particle: "#10A37F" },
   { id: "canva-pro-1m", name: "Canva Pro (1 Month)", tag: "🎨 Pro Monthly", duration: "1 Month", price: "$1", oldPrice: "$2", description: "Canva Pro 1 Month personal account access with Magic AI Studio, Brand Kit, background remover, and premium templates.", tagline: "1 Month access to all Canva AI tools & background remover.", stock: "99+", logo: BRAND.canva, color: "#7D2AE8", color2: "#00C4CC", particle: "#A78BFA" },
   { id: "figma-pro-2y", name: "Figma Pro (2 Years)", tag: "🎨 2 Years Plan", duration: "2 Years Plan", price: "$12", oldPrice: "$20", description: "Figma Pro 2 Years Plan with 1 month guarantee. The Make feature is now available in Opus 4.7 with 3,000 credits per month. Format: email:password.", tagline: "2 Years Figma Pro Plan · Make in Opus 4.7 & 3,000 credits/mo.", stock: "15", logo: BRAND.figma, color: "#F24E1E", color2: "#A259FF", particle: "#0ACF83" },
   { id: "miro-lifetime-100", name: "Miro Lifetime (100 Invites)", tag: "👑 Admin Control", duration: "Lifetime Access", price: "$25", oldPrice: "$35", description: "Miro Lifetime Panel 100 Invites with Absolute Admin Control. You are Owner and Admin of the team controlling all settings and spaces for up to 100 members.", tagline: "Lifetime Admin Panel with 100 Invites & full team control.", stock: "5", logo: BRAND.miro, color: "#FFD02F", color2: "#050038", particle: "#FFD02F" },
-  { id: "nordvpn-private", name: "NordVPN Private Account", tag: "🔒 100% Private", duration: "1 Year", price: "$19", oldPrice: "$25", description: "NordVPN Private Account with private credentials, multi-device login, unlimited bandwidth & ultra-fast secure servers.", tagline: "100% Private Account with full credentials and multi-device access.", stock: "12", logo: BRAND.nord, color: "#0060FF", color2: "#8B5CF6", particle: "#60A5FA" },
   { id: "canva-pro-edu", name: "Canva Pro (3 Years)", tag: "🔥 Best Value", duration: "3 Years", price: "$2", oldPrice: "$3", description: "Canva Pro Edu invite for individual users — 3 years of access to Canva AI, magic design, background remover.", tagline: "3 Years access to all Canva AI tools & background remover.", stock: "99+", logo: BRAND.canva, color: "#7D2AE8", color2: "#00C4CC", particle: "#A78BFA" },
   { id: "lovable-ai-100c", name: "Lovable AI Pro", tag: "💎 100 Credits", duration: "1 Month", price: "$5", oldPrice: "$7", description: "Lovable AI Pro with 100 credits for 1 month. Fast premium AI generation.", tagline: "100 AI credits for 1 month smooth generation access.", stock: "9", logo: BRAND.lovable, color: "#EE0F79", color2: "#8B5CF6", particle: "#A78BFA" },
   { id: "youtube-premium-12m", name: "YouTube Premium", tag: "📺 Fixed Family Slot", duration: "12 Months", price: "$32", oldPrice: "$40", description: "12 Months of stable YouTube Premium and YouTube Music access on your personal Google account.", tagline: "Ad-free videos & YouTube Music for 12 months on your Google account.", stock: "4", logo: BRAND.youtube, color: "#FF0000", color2: "#cc0000", particle: "#FF0000" },
   { id: "tiktok-growth-challenge", name: "TikTok Creator Growth", tag: "🇺🇸 USA Account", duration: "One-Time", price: "$35", oldPrice: "$45", description: "Creator Growth Challenge activation on your eligible USA TikTok account with activation warranty.", tagline: "Fast policy-compliant activation on your USA TikTok creator account.", stock: "5", logo: BRAND.tiktok, color: "#FE2C55", color2: "#25F4EE", particle: "#FE2C55" },
   { id: "heygen-creator-600c", name: "HeyGen Creator", tag: "🎬 600 Credits", duration: "30 Days", price: "$16", oldPrice: "$22", description: "HeyGen Creator subscription with 600 AI credits for 30 days. Export Full HD 1080p videos with multi-language support. 24-hour warranty.", tagline: "600 AI Credits for 30 days · 1080p Full HD video export.", stock: "12", logo: BRAND.heygen, color: "#5C24FF", color2: "#0066FF", particle: "#6366F1" },
   { id: "notion-plus-12m", name: "Notion Plus", tag: "🎓 12 Months", duration: "12 Months", price: "$5", oldPrice: "$8", description: "Notion Education Plus Account for 12 months with full Pro features and 3,000 AI credits per month. Email change allowed and Outlook mail access included.", tagline: "12 Months Education Plus · 3,000 AI credits/month & email change allowed.", stock: "15", logo: BRAND.notion, color: "#FFFFFF", color2: "#888888", particle: "#FFFFFF" },
-  { id: "surfshark-vpn-1y", name: "Surfshark VPN", tag: "❌ Out of Stock", duration: "1 Year", price: "$14", oldPrice: "$18", description: "1-year premium VPN subscription with global server access, high-speed browsing & streaming, encrypted privacy — Currently Out of Stock.", tagline: "1-Year encrypted global privacy & high-speed streaming VPN (Out of Stock).", stock: "0", logo: BRAND.surfshark, color: "#1C9FE8", color2: "#22D3EE", particle: "#22D3EE" },
   { id: "supergrok-12m-premium", name: "SuperGrok 12 Months", tag: "❌ Out of Stock", duration: "12 Months", price: "$12", oldPrice: "$18", description: "SuperGrok 12-month premium subscription powered by X — Currently Out of Stock.", tagline: "12 Months SuperGrok subscription (Out of Stock).", stock: "0", logo: BRAND.grok, color: "#1DA1F2", color2: "#8B5CF6", particle: "#60A5FA" },
 ];
 
@@ -231,13 +224,13 @@ export const ALL_PRODUCTS = [
     duration: "18 Months",
     price: "$12",
     oldPrice: "$20",
-    stock: "2",
+    stock: "0",
     color: "#4285F4",
     logo: BRAND.gemini,
-    tag: "⚠️ Last Day Deal: 2,999 PKR",
-    tagline: "🚨 Ending Today · Limited Stock (Only 2 Left)! 18 Months Gemini Pro on your Gmail · 5TB cloud storage & Veo AI.",
-    description: "🔥 LAST DAY OFFER · EXTREMELY LIMITED STOCK: Official Google Gemini Pro AI on your personal Gmail for 18 Months. Only 2 slots remaining! Massive 5TB Google One cloud storage, 2M context window, Imagen 3 image generation & Veo video credits for 2,999 PKR / $12 (Regular $20 / Rs. 5,500) with instant 15-minute WhatsApp activation.",
-    hasTimer: true,
+    tag: "❌ Out of Stock",
+    tagline: "Currently Out of Stock — 18 Months Gemini Pro on your Gmail · 5TB cloud storage & Veo AI.",
+    description: "Official Google Gemini Pro AI on your personal Gmail for 18 Months with 5TB Google One cloud storage, 2M context window, Imagen 3 & Veo video credits — Currently Out of Stock. Orders are temporarily closed.",
+    hasTimer: false,
     features: [
       "Official 18 Months Google Gemini Pro (Advanced) Access",
       "5TB High-Speed Google One Cloud Storage (Drive, Gmail, Photos)",
@@ -246,39 +239,32 @@ export const ALL_PRODUCTS = [
       "Imagen 3 Next-Gen Photorealistic AI Image Generator",
       "Massive 2 Million Token Context Window",
       "Native Google Workspace Integration (Docs, Sheets, Slides, Drive & Gmail)",
-      "No VPN Required — 100% Direct Global Access",
-      "Family Sharing Group Benefits Included"
+      "Works Directly in Pakistan — 100% Global Access",
+      "Currently Out of Stock"
     ],
     whatsIncluded: [
       "Official 18-Month Gemini Pro Activation on Personal Gmail",
       "Full 5TB Cloud Storage Allocated Instantly",
       "Access via gemini.google.com and Android / iOS Gemini App",
       "Veo Video & Imagen 3 Creation Suite Access",
-      "Instant WhatsApp Activation & Setup Support (5–15 mins)",
-      "100% Activation Guarantee & Verification Support",
-      "Flexible Payment: JazzCash, EasyPaisa, SadaPay, Bank & Crypto"
+      "Currently Out of Stock"
     ],
     requirements: [
-      "Your personal Google / Gmail account (no new email required)",
-      "Compatible with any device: Windows PC, Mac, Android, and iPhone"
+      "Currently Out of Stock"
     ],
     termsOfUse: [
-      "Activate on your personal Google account via the official redeem / family invitation link",
-      "Features, credits, storage allocations and usage limits are subject to Google's terms and availability",
-      "Personal Gmail account must be eligible to join a Google Family group (not in another group within 12 months)"
+      "Currently Out of Stock"
     ],
     warrantyPolicy: [
-      "Warranty is provided until successful activation and full duration verification on your Google account",
-      "Once the subscription is activated and the duration and 5TB storage reflect on your account, the order is fulfilled",
-      "Dedicated WhatsApp assistance provided for initial setup and family invitation acceptance"
+      "Currently Out of Stock"
     ],
-    warrantyNote: "Verified activation warranty · Last day offer (Only 2 slots left)",
+    warrantyNote: "Out of Stock",
     seo: {
-      titleTag: "Google Gemini Pro 18 Months Price — 2,999 PKR ($12) | PrimeToolsHub",
-      metaDescription: "Buy Google Gemini Pro 18 Months for 2,999 PKR ($12). Last Day Offer with 5TB Google One cloud storage, 2M context, Imagen 3 & Veo AI video generation. Only 2 slots left!",
-      h1: "Google Gemini Pro 18 Months — Last Day Deal & 5TB Storage",
+      titleTag: "Google Gemini Pro 18 Months (Out of Stock) | PrimeToolsHub",
+      metaDescription: "Google Gemini Pro 18 Months with 5TB Google One cloud storage, 2M context, Imagen 3 & Veo AI video generation — Currently Out of Stock at PrimeToolsHub.",
+      h1: "Google Gemini Pro 18 Months — Currently Out of Stock",
       primaryKeyword: "google gemini pro price",
-      secondaryKeywords: ["gemini pro 18 months", "google gemini 18 months price", "buy gemini pro 2999 pkr", "gemini advanced subscription"]
+      secondaryKeywords: ["gemini pro 18 months", "google gemini 18 months out of stock", "gemini advanced subscription"]
     },
   },
   {
@@ -448,57 +434,6 @@ export const ALL_PRODUCTS = [
     termsOfUse: ["Strict device limit: up to 2 devices only."],
     warrantyPolicy: ["Full 30-Day Warranty."],
     warrantyNote: "Full 30-Day Warranty · Max 2 devices",
-  },
-  {
-    id: "nordvpn-3m",
-    name: "NordVPN — 3 Months",
-    duration: "3 Months",
-    price: "$4",
-    oldPrice: "$6",
-    stock: "90",
-    color: "#0060FF",
-    logo: BRAND.nord,
-    tag: "🛡️ Single Device",
-    tagline: "3 Months fast redeem link activation without card required.",
-    description: "NordVPN 3 Months single device subscription via easy activation redeem link or credentials. High-speed global servers, encrypted connection, and streaming unlocked.",
-    features: [
-      "3 Months Premium Subscription (Single Device)",
-      "Easy Activation via Redeem Link",
-      "Fast & Secure VPN with Double Encryption",
-      "Access to 6,000+ Servers Across 111 Countries",
-      "Bypass Geo-Restrictions & Stream Netflix / BBC iPlayer"
-    ],
-    whatsIncluded: ["NordVPN Redeem Link / Account", "Activation Instructions"],
-    requirements: ["Only your email address is required.", "No Credit/Debit Card required."],
-    termsOfUse: ["Single device connection. Redeem using the provided link."],
-    warrantyPolicy: ["Activation guarantee and support included."],
-    warrantyNote: "3 Months · Single Device · Fast Redeem",
-  },
-  {
-    id: "nordvpn-private",
-    name: "NordVPN Private Account",
-    duration: "1 Year / Multi-Device",
-    price: "$19",
-    oldPrice: "$25",
-    stock: "12",
-    color: "#0060FF",
-    logo: BRAND.nord,
-    tag: "🔒 100% Private Account",
-    tagline: "Dedicated private account with full credentials & multi-device protection.",
-    description: "NordVPN 100% Private Account for 1 Year. Dedicated credentials, multi-device support, Threat Protection Pro, Meshnet, and military-grade encryption.",
-    features: [
-      "100% Private NordVPN Account",
-      "Full Login Credentials (You Own the Login)",
-      "Multi-Device Support (Up to 6 Simultaneous Devices)",
-      "Ultra-Fast NordLynx Protocol",
-      "Threat Protection Pro & Ad Blocker",
-      "Works on Windows, Mac, Android, iOS, and Firestick"
-    ],
-    whatsIncluded: ["Dedicated Private Account (Email : Password)", "1 Year Full Access", "Warranty Support"],
-    requirements: ["Compatible with PC, Mac, Phone, Tablet"],
-    termsOfUse: ["Private account for personal use."],
-    warrantyPolicy: ["Full Replacement Warranty for the entire duration."],
-    warrantyNote: "1 Year · Private Account · Multi-Device",
   },
   {
     id: "canva-pro-1m",
@@ -857,11 +792,11 @@ export const ALL_PRODUCTS = [
       "24-Hour Package Warranty"
     ],
     requirements: [
-      "NOTE: PLEASE USE PROXY OR VPN IP USA",
+      "NOTE: PLEASE USE USA PROXY / IP",
       "Check and log in to your account immediately after delivery"
     ],
     termsOfUse: [
-      "Must use USA Proxy or VPN IP to log in and create content",
+      "Must use USA Proxy / IP to log in and create content",
       "Handover format: TK HeyGen | MK HeyGen",
       "Package warranty only, no warranty due to use in violation of policy"
     ],
@@ -870,7 +805,7 @@ export const ALL_PRODUCTS = [
       "Warranty applies to package warranty only",
       "No warranty for account suspensions due to policy violations or non-USA IP usage"
     ],
-    warrantyNote: "24-Hour Warranty · Must use USA VPN/Proxy",
+    warrantyNote: "24-Hour Warranty · Must use USA Proxy / IP",
   },
   {
     id: "youtube-premium-12m",
@@ -902,13 +837,13 @@ export const ALL_PRODUCTS = [
     logo: BRAND.youtube,
     tag: "🔗 Redemption Link",
     tagline: "3 Months YouTube Premium via redemption link for fresh Gmail.",
-    description: "3 Months of YouTube Premium via a redemption link. Easy activation for fresh Gmail accounts with a USA VPN.",
+    description: "3 Months of YouTube Premium via a redemption link. Easy activation for fresh Gmail accounts with a USA IP / Proxy.",
     features: ["3 Months YouTube Premium", "Ad-Free Videos", "Background Play", "Offline Downloads", "YouTube Music Premium", "Easy Activation via Redemption Link"],
     whatsIncluded: ["3 Months YouTube Premium", "Ad-Free Videos", "Background Play", "Offline Downloads", "YouTube Music Premium", "Easy Activation via Redemption Link"],
-    requirements: ["Fresh Gmail account.", "USA VPN."],
-    termsOfUse: ["Fresh Gmail account.", "USA VPN."],
+    requirements: ["Fresh Gmail account.", "USA IP / Proxy."],
+    termsOfUse: ["Fresh Gmail account.", "USA IP / Proxy."],
     warrantyPolicy: ["Activation support will be provided."],
-    warrantyNote: "Fresh Gmail + USA VPN required",
+    warrantyNote: "Fresh Gmail + USA IP / Proxy required",
   },
   {
     id: "youtube-premium-1m",
@@ -947,44 +882,6 @@ export const ALL_PRODUCTS = [
     termsOfUse: ["Provide valid TikTok account login credentials", "Rewards and payouts are subject to TikTok's eligibility criteria and performance"],
     warrantyPolicy: ["Activation Warranty Only until the Growth Challenge has been successfully activated on the account"],
     warrantyNote: "USA TikTok account required · Activation warranty only",
-  },
-  {
-    id: "surfshark-vpn-1y",
-    name: "Surfshark VPN — 1 Year",
-    duration: "1 Year",
-    price: "$14",
-    oldPrice: "$18",
-    stock: "0",
-    color: "#1C9FE8",
-    logo: BRAND.surfshark,
-    tag: "❌ Out of Stock",
-    tagline: "1-Year encrypted global privacy & high-speed streaming VPN (Out of Stock).",
-    description: "1-year premium VPN subscription with global server access, high-speed browsing & streaming, encrypted privacy — Currently Out of Stock.",
-    features: ["1 Year Premium Subscription", "Fast & Secure VPN", "Global Server Access", "High-Speed Browsing & Streaming", "Privacy & Encrypted Connection", "Currently Out of Stock"],
-    whatsIncluded: ["1 Year Premium Subscription", "Fast & Secure VPN", "Global Server Access"],
-    requirements: ["Currently Out of Stock"],
-    termsOfUse: ["Currently Out of Stock"],
-    warrantyPolicy: ["Currently Out of Stock"],
-    warrantyNote: "Out of Stock",
-  },
-  {
-    id: "surfshark-vpn-1m",
-    name: "Surfshark VPN – 1 Month",
-    duration: "1 Month",
-    price: "$2",
-    oldPrice: "$3",
-    stock: "0",
-    color: "#1C9FE8",
-    logo: BRAND.surfshark,
-    tag: "❌ Out of Stock",
-    tagline: "1 Month single device high-speed VPN access (Out of Stock).",
-    description: "1 Month of Surfshark VPN premium access — Currently Out of Stock.",
-    features: ["1 Month Premium Subscription", "Currently Out of Stock"],
-    whatsIncluded: ["Premium VPN Access"],
-    requirements: ["Currently Out of Stock"],
-    termsOfUse: ["Currently Out of Stock"],
-    warrantyPolicy: ["Currently Out of Stock"],
-    warrantyNote: "Out of Stock",
   },
   {
     id: "supergrok-12m-premium",

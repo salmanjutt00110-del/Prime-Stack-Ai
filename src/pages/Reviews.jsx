@@ -18,7 +18,7 @@ const SEED_REVIEWS = [
   { name: "Usman Tariq", role: "Startup Founder", rating: 5, text: "SuperGrok 12 months premium is stable and fast. The team guided me through 2FA setup. Genuinely premium service.", product: "SuperGrok 12 Months Premium", date: "5 days ago" },
   { name: "Mariam J.", role: "TikTok Creator", rating: 5, text: "They activated the Creator Growth Challenge on my USA account smoothly. Honest, fast, and exactly as described.", product: "TikTok Creator Growth", date: "2 months ago" },
   { name: "Faisal Iqbal", role: "Video Editor", rating: 5, text: "Veo 3 gave me 45,000 credits and unlimited video generation. Best price I've found anywhere. Will buy again.", product: "Google Veo 3", date: "4 days ago" },
-  { name: "Zainab A.", role: "Freelancer", rating: 5, text: "Surfshark VPN 1 year activated instantly with the redeem code. Streaming is fast and secure. Great experience overall.", product: "Surfshark VPN", date: "3 days ago" },
+  { name: "Zainab A.", role: "UI/UX Designer", rating: 5, text: "Figma Pro 2-year plan activated smoothly with 3,000 monthly credits and Make in Opus 4.7. Great experience overall.", product: "Figma Pro", date: "3 days ago" },
 ];
 
 const STATS = [
@@ -35,7 +35,7 @@ const getProductColor = (product) => {
   if (p.includes("canva")) return { bg: "rgba(125, 42, 232, 0.12)", border: "rgba(125, 42, 232, 0.25)", text: "#A78BFA" };
   if (p.includes("capcut") || p.includes("tiktok")) return { bg: "rgba(254, 44, 85, 0.12)", border: "rgba(254, 44, 85, 0.25)", text: "#FE2C55" };
   if (p.includes("grok")) return { bg: "rgba(29, 161, 242, 0.12)", border: "rgba(29, 161, 242, 0.25)", text: "#60A5FA" };
-  if (p.includes("surfshark")) return { bg: "rgba(28, 159, 232, 0.12)", border: "rgba(28, 159, 232, 0.25)", text: "#22D3EE" };
+  if (p.includes("figma")) return { bg: "rgba(242, 78, 30, 0.12)", border: "rgba(242, 78, 30, 0.25)", text: "#FF7262" };
   return { bg: "rgba(255, 255, 255, 0.08)", border: "rgba(255, 255, 255, 0.15)", text: "#FFFFFF" };
 };
 
@@ -111,7 +111,7 @@ export default function Reviews() {
     <div className="relative min-h-screen bg-[#050505] text-white overflow-x-hidden flex flex-col justify-between">
       <SEOHead
         title="Verified Customer Reviews &amp; Ratings â€” Prime Tools Hub"
-        description="Read 100% verified customer reviews and feedback for ChatGPT Plus, Gemini Pro, Canva Pro, CapCut Pro, SuperGrok, Surfshark VPN, and agency services at Prime Tools Hub."
+        description="Read 100% verified customer reviews and feedback for ChatGPT Plus, Gemini Pro, Canva Pro, CapCut Pro, SuperGrok, Figma Pro, and agency services at Prime Tools Hub."
         canonicalUrl={`${DOMAIN}/reviews`}
         schemaJson={schemaGraph}
       />

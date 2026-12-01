@@ -55,7 +55,7 @@ export default function DisclaimerPage() {
               1. Non-Affiliation Statement
             </h2>
             <p>
-              Prime Tools Hub (primetoolshub.store) is an independent reseller of software subscriptions, team education slots, and digital utility accounts. We are <strong className="text-white">NOT officially affiliated, authorized, endorsed by, or in any way connected</strong> with OpenAI Inc., Canva Pty Ltd, Google LLC, CapCut / ByteDance Ltd., Nord Security, Surfshark B.V., Notion Labs Inc., Figma Inc., or any of their subsidiaries or affiliates.
+              Prime Tools Hub (primetoolshub.store) is an independent reseller of software subscriptions, team education slots, and digital utility accounts. We are <strong className="text-white">NOT officially affiliated, authorized, endorsed by, or in any way connected</strong> with OpenAI Inc., Canva Pty Ltd, Google LLC, CapCut / ByteDance Ltd., Notion Labs Inc., Figma Inc., or any of their subsidiaries or affiliates.
             </p>
           </section>
 

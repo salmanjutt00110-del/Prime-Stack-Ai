@@ -27,8 +27,8 @@ const REVIEWS_ROW_1 = [
     name: "Fatima Rizvi",
     city: "Peshawar 🇵🇰",
     rating: 5,
-    text: "Surfshark VPN ka price bohot sasta hai official pricing se. Shukriya Prime Tools Hub!",
-    tool: "Surfshark VPN",
+    text: "Figma Pro 2 years plan ka price bohot sasta hai official pricing se. Shukriya Prime Tools Hub!",
+    tool: "Figma Pro",
   },
   {
     name: "Kashif Mehmood",

@@ -26,7 +26,7 @@ export default function HowItWorksPage() {
       generateHowToSchema(),
       generateWebPageSchema({
         name: "How It Works — 4-Step Simple Order Guide",
-        description: "Learn how to order ChatGPT Plus, Canva Pro, Gemini Pro & VPNs in 4 simple steps: Browse → Click WhatsApp → Pay via JazzCash/EasyPaisa → Get Instant Delivery.",
+        description: "Learn how to order ChatGPT Plus, Canva Pro, Gemini Pro & AI tools in 4 simple steps: Browse → Click WhatsApp → Pay via JazzCash/EasyPaisa → Get Instant Delivery.",
         url: pageUrl,
         breadcrumbItems,
       }),
@@ -38,7 +38,7 @@ export default function HowItWorksPage() {
     <div className="min-h-screen bg-[#050505] text-slate-100 font-sans selection:bg-[#00ff88] selection:text-black">
       <SEOHead
         title="How to Order AI Tools &amp; Subscriptions — Prime Tools Hub"
-        description="Learn how to order ChatGPT Plus, Canva Pro, Gemini Pro & VPNs in 4 simple steps: Browse → Click WhatsApp → Pay via JazzCash/EasyPaisa → Get Instant Delivery."
+        description="Learn how to order ChatGPT Plus, Canva Pro, Gemini Pro & AI tools in 4 simple steps: Browse → Click WhatsApp → Pay via JazzCash/EasyPaisa → Get Instant Delivery."
         canonicalUrl={pageUrl}
         schemaJson={schemaGraph}
       />

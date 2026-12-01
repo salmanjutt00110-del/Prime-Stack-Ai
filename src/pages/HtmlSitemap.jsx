@@ -5,13 +5,17 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEOHead from "@/components/SEOHead";
 import Breadcrumb from "@/components/Breadcrumb";
-import { DOMAIN, generateBreadcrumbSchema } from "@/lib/seoSchema";
-import { ChevronRight, Cpu, Layers, ShieldCheck, Zap, MessageCircle, FileText } from "lucide-react";
+import { DOMAIN, generateBreadcrumbSchema, generateWebPageSchema } from "@/lib/seoSchema";
+import { ChevronRight, Cpu, Layers, ShieldCheck, Zap, MessageCircle, FileText, BookOpen, Handshake } from "lucide-react";
+import { blogPosts } from "@/data/blogPosts";
 
 export default function HtmlSitemap() {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
+
+  const pageUrl = `${DOMAIN}/html-sitemap`;
+  const breadcrumbItems = [{ name: "HTML Sitemap", url: "/html-sitemap" }];
 
   // Categorize products
   const aiProducts = ALL_PRODUCTS.filter(p => 
@@ -22,12 +26,8 @@ export default function HtmlSitemap() {
     p.id.includes("canva") || p.id.includes("capcut") || p.id.includes("tiktok") || p.id.includes("figma")
   );
 
-  const vpnProducts = ALL_PRODUCTS.filter(p => 
-    p.id.includes("surfshark") || p.id.includes("nord")
-  );
-
   const otherProducts = ALL_PRODUCTS.filter(p => 
-    p.id.includes("youtube")
+    p.id.includes("youtube") || p.id.includes("office") || p.id.includes("miro")
   );
 
   const agencyServices = [
@@ -40,11 +40,15 @@ export default function HtmlSitemap() {
 
   const corePages = [
     { name: "Home — Premium AI Marketplace", link: "/" },
+    { name: "Partners & Backlinks Directory (Embed Badges)", link: "/partners" },
+    { name: "AI Educational Blog & Guides", link: "/blog" },
     { name: "Verified Customer Reviews & Proofs", link: "/reviews" },
     { name: "Bulk Purchase Discounts & Reseller Pricing", link: "/#bulk-offers" },
-    { name: "Tiered Rewards & Free Gifts", link: "/#products" },
-    { name: "Frequently Asked Questions (FAQ)", link: "/#faq" },
-    { name: "Contact Support & Order Verification", link: "/#contact" },
+    { name: "Frequently Asked Questions (FAQ)", link: "/faq" },
+    { name: "How It Works (15-min WhatsApp Order)", link: "/how-it-works" },
+    { name: "Price Comparison Guide", link: "/compare" },
+    { name: "Track Your Order", link: "/track-order" },
+    { name: "Contact Support & Order Verification", link: "/contact" },
   ];
 
   const sitemapSchema = {
@@ -52,7 +56,7 @@ export default function HtmlSitemap() {
     "@graph": [
       generateWebPageSchema({
         name: "HTML Sitemap — Full Product & Page Index — Prime Tools Hub",
-        description: "Comprehensive HTML Sitemap for Prime Tools Hub. Easily navigate all premium AI tools, creator accounts, VPN subscriptions, agency services, and customer review pages.",
+        description: "Comprehensive HTML Sitemap for Prime Tools Hub. Easily navigate all premium AI tools, creator accounts, productivity suites, agency services, and customer review pages.",
         url: pageUrl,
         breadcrumbItems
       }),
@@ -64,7 +68,7 @@ export default function HtmlSitemap() {
     <div className="relative min-h-screen bg-[#02040a] text-white flex flex-col justify-between overflow-x-hidden">
       <SEOHead
         title="HTML Sitemap — Full Product & Page Index — Prime Tools Hub"
-        description="Comprehensive HTML Sitemap for Prime Tools Hub. Easily navigate all premium AI tools, creator accounts, VPN subscriptions, agency services, and customer review pages."
+        description="Comprehensive HTML Sitemap for Prime Tools Hub. Easily navigate all premium AI tools, creator accounts, productivity suites, agency services, and customer review pages."
         canonicalUrl={pageUrl}
         schemaJson={sitemapSchema}
       />
@@ -144,29 +148,15 @@ export default function HtmlSitemap() {
               </ul>
             </div>
 
-            {/* 3. VPN & Privacy Services */}
+            {/* 3. Productivity & Media Subscriptions */}
             <div className="rounded-2xl p-6 border bg-white/[0.02] border-white/10 backdrop-blur-xl shadow-xl">
               <div className="flex items-center gap-2.5 mb-5 pb-3 border-b border-white/10">
                 <div className="p-2 rounded-xl bg-cyan-500/20 text-cyan-400 border border-cyan-500/30">
                   <ShieldCheck size={20} />
                 </div>
-                <h2 className="font-display font-bold text-lg text-white">VPN &amp; Privacy Services</h2>
+                <h2 className="font-display font-bold text-lg text-white">Productivity &amp; Media Subscriptions</h2>
               </div>
               <ul className="space-y-3 font-body text-sm">
-                {vpnProducts.map(p => (
-                  <li key={p.id}>
-                    <Link
-                      to={`/product/${p.id}`}
-                      className="flex items-center justify-between group text-slate-300 hover:text-white transition-colors"
-                    >
-                      <span className="group-hover:translate-x-1 transition-transform flex items-center gap-1.5">
-                        <ChevronRight size={14} className="text-cyan-400 shrink-0" />
-                        <span className="line-clamp-1">{p.name}</span>
-                      </span>
-                      <span className="text-[11px] font-mono text-cyan-300/70 shrink-0">{p.price}</span>
-                    </Link>
-                  </li>
-                ))}
                 {otherProducts.map(p => (
                   <li key={p.id}>
                     <Link
@@ -242,28 +232,68 @@ export default function HtmlSitemap() {
                 <li>
                   <Link to="/lahore" className="flex items-center group text-slate-300 hover:text-white transition-colors">
                     <ChevronRight size={14} className="text-amber-400 shrink-0" />
-                    <span className="group-hover:translate-x-1 transition-transform ml-1.5">Lahore â€” AI Tools &amp; Subscriptions</span>
+                    <span className="group-hover:translate-x-1 transition-transform ml-1.5">Lahore — AI Tools &amp; Subscriptions</span>
                   </Link>
                 </li>
                 <li>
                   <Link to="/karachi" className="flex items-center group text-slate-300 hover:text-white transition-colors">
                     <ChevronRight size={14} className="text-amber-400 shrink-0" />
-                    <span className="group-hover:translate-x-1 transition-transform ml-1.5">Karachi â€” Fast Digital Delivery</span>
+                    <span className="group-hover:translate-x-1 transition-transform ml-1.5">Karachi — Fast Digital Delivery</span>
                   </Link>
                 </li>
                 <li>
                   <Link to="/islamabad" className="flex items-center group text-slate-300 hover:text-white transition-colors">
                     <ChevronRight size={14} className="text-amber-400 shrink-0" />
-                    <span className="group-hover:translate-x-1 transition-transform ml-1.5">Islamabad &amp; Pindi â€” Subscriptions</span>
+                    <span className="group-hover:translate-x-1 transition-transform ml-1.5">Islamabad — AI Subscriptions</span>
                   </Link>
                 </li>
                 <li>
                   <Link to="/faisalabad" className="flex items-center group text-slate-300 hover:text-white transition-colors">
                     <ChevronRight size={14} className="text-amber-400 shrink-0" />
-                    <span className="group-hover:translate-x-1 transition-transform ml-1.5">Faisalabad â€” Affordable AI Tools</span>
+                    <span className="group-hover:translate-x-1 transition-transform ml-1.5">Faisalabad — Affordable AI Tools</span>
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/rawalpindi" className="flex items-center group text-slate-300 hover:text-white transition-colors">
+                    <ChevronRight size={14} className="text-amber-400 shrink-0" />
+                    <span className="group-hover:translate-x-1 transition-transform ml-1.5">Rawalpindi — Premium AI Subscriptions</span>
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/peshawar" className="flex items-center group text-slate-300 hover:text-white transition-colors">
+                    <ChevronRight size={14} className="text-amber-400 shrink-0" />
+                    <span className="group-hover:translate-x-1 transition-transform ml-1.5">Peshawar — Creator &amp; Student Tools</span>
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/multan" className="flex items-center group text-slate-300 hover:text-white transition-colors">
+                    <ChevronRight size={14} className="text-amber-400 shrink-0" />
+                    <span className="group-hover:translate-x-1 transition-transform ml-1.5">Multan — Best Price AI Tools</span>
                   </Link>
                 </li>
               </ul>
+            </div>
+
+            {/* 7. AI Educational Guides & Blog Posts */}
+            <div className="rounded-2xl p-6 border bg-white/[0.02] border-white/10 backdrop-blur-xl shadow-xl md:col-span-2 lg:col-span-3">
+              <div className="flex items-center gap-2.5 mb-5 pb-3 border-b border-white/10">
+                <div className="p-2 rounded-xl bg-purple-500/20 text-purple-400 border border-purple-500/30">
+                  <BookOpen size={20} />
+                </div>
+                <h2 className="font-display font-bold text-lg text-white">AI Tools Educational Guides &amp; Tutorials</h2>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 font-body text-xs">
+                {blogPosts.map(post => (
+                  <Link
+                    key={post.slug}
+                    to={`/blog/${post.slug}`}
+                    className="flex items-center group text-slate-300 hover:text-emerald-400 transition-colors p-2 rounded-lg hover:bg-white/[0.02]"
+                  >
+                    <ChevronRight size={13} className="text-purple-400 shrink-0 mr-1.5" />
+                    <span className="line-clamp-1">{post.title}</span>
+                  </Link>
+                ))}
+              </div>
             </div>
 
           </div>

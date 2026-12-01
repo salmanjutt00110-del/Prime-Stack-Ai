@@ -17,7 +17,7 @@ export default function ComparePage() {
     "@graph": [
       generateWebPageSchema({
         name: "Compare AI Subscription Wholesale Prices in USD — Prime Tools Hub",
-        description: "Compare Prime Tools Hub wholesale prices in USD with official retail prices for ChatGPT Plus, Canva Pro, Gemini, CapCut & NordVPN. Save up to 80%.",
+        description: "Compare Prime Tools Hub wholesale prices in USD with official retail prices for ChatGPT Plus, Canva Pro, Gemini, CapCut & Figma Pro. Save up to 80%.",
         url: pageUrl,
         breadcrumbItems
       }),
@@ -29,7 +29,7 @@ export default function ComparePage() {
     <div className="min-h-screen bg-[#050505] text-slate-100 font-sans selection:bg-[#00ff88] selection:text-black">
       <SEOHead
         title="Compare AI Subscription Wholesale Prices in USD — Prime Tools Hub"
-        description="Compare Prime Tools Hub wholesale prices in USD with official retail prices for ChatGPT Plus, Canva Pro, Gemini, CapCut & NordVPN. Save up to 80%."
+        description="Compare Prime Tools Hub wholesale prices in USD with official retail prices for ChatGPT Plus, Canva Pro, Gemini, CapCut & Figma Pro. Save up to 80%."
         canonicalUrl={pageUrl}
         schemaJson={compareSchema}
       />

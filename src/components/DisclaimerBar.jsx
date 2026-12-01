@@ -12,7 +12,6 @@ function getProductTheme(id) {
   if (lowerId.includes("capcut")) return { from: "#FE2C55", to: "#25F4EE" };
   if (lowerId.includes("canva")) return { from: "#7D2AE8", to: "#00C4CC" };
   if (lowerId.includes("grok")) return { from: "#1DA1F2", to: "#8B5CF6" };
-  if (lowerId.includes("surfshark")) return { from: "#1C9FE8", to: "#22D3EE" };
   if (lowerId.includes("tiktok")) return { from: "#FE2C55", to: "#25F4EE" };
   return null;
 }

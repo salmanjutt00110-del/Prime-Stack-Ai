@@ -114,7 +114,7 @@ export default function ProductDetail() {
   const categoryName = getProductCategory(product);
   const accent = product.color || "#3B82F6";
   const rgb = hexToRgb(accent) || [5, 5, 5];
-  const isOutOfStock = product.stock === "0" || product.stock === 0 || String(product.stock).toLowerCase().includes("out of stock") || String(product.id || "").toLowerCase().includes("grok") || String(product.name || "").toLowerCase().includes("grok");
+  const isOutOfStock = product.stock === "0" || product.stock === 0 || String(product.stock).toLowerCase().includes("out of stock") || String(product.id || "").toLowerCase().includes("grok") || String(product.name || "").toLowerCase().includes("grok") || String(product.id || "").toLowerCase().includes("gemini-pro-18");
   
   const bgBaseColor = `rgb(${Math.max(4, Math.round(rgb[0] * 0.045))}, ${Math.max(4, Math.round(rgb[1] * 0.045))}, ${Math.max(4, Math.round(rgb[2] * 0.045))})`;
 
@@ -330,10 +330,10 @@ export default function ProductDetail() {
             <BulkPurchaseBanner variant="compact" productName={product.name} />
 
             {/* 24-Hour Urgency Countdown Timer */}
-            {(product.hasTimer || product.id === "muse-ai" || product.id === "gemini-pro-18") && (
+            {!isOutOfStock && (product.hasTimer || product.id === "muse-ai") && (
               <CountdownTimer 
-                targetPrice={product.id === "muse-ai" ? "1,499 PKR ($6)" : (product.id === "gemini-pro-18" ? "2,999 PKR ($12)" : product.price)} 
-                futurePrice={product.id === "muse-ai" ? "3,000 PKR ($12)" : (product.id === "gemini-pro-18" ? "5,500 PKR ($20)" : product.oldPrice)} 
+                targetPrice={product.id === "muse-ai" ? "1,499 PKR ($6)" : product.price} 
+                futurePrice={product.id === "muse-ai" ? "3,000 PKR ($12)" : product.oldPrice} 
               />
             )}
           </motion.div>

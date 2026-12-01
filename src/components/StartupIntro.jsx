@@ -35,7 +35,7 @@ const PLATFORMS = [
   { name: "Lovable", color: "#EE0F79" },
   { name: "Veo", color: "#8B5CF6" },
   { name: "CapCut", color: "#FE2C55" },
-  { name: "Surfshark", color: "#00D1B2" },
+  { name: "HeyGen", color: "#5C24FF" },
   { name: "OpenAI", color: "#10A37F" }
 ];
 

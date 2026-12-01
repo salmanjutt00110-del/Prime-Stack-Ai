@@ -53,7 +53,7 @@ export const translations = {
     cat_creative: "Design & Video",
     cat_streaming: "Streaming & Fun",
     cat_agency: "Agency Services",
-    cat_dev: "VPN & Dev Tools",
+    cat_dev: "Dev & Coding Tools",
     card_buy_now: "Order on WhatsApp",
     card_view_details: "View Details",
     card_verified: "100% Verified",

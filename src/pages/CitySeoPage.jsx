@@ -30,7 +30,7 @@ const CITIES = {
       { question: "What is the price of ChatGPT Plus in Lahore?", answer: "ChatGPT Plus is available at competitive USD rates with full warranty on PrimeToolsHub." },
       { question: "How to pay using EasyPaisa or JazzCash?", answer: "Send us a WhatsApp message, select your plan, pay locally, and receive instant access." },
       { question: "Is same-day delivery guaranteed in Lahore?", answer: "Yes! 90% of digital orders are delivered within 15 minutes." },
-      { question: "Which tools are available?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Google Gemini Pro, Surfshark VPN, NordVPN, Google VEO 3, Figma Pro, Office 365, and more." },
+      { question: "Which tools are available?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Google Gemini Pro, Google VEO 3, Figma Pro, Office 365, Miro, and more." },
     ],
   },
   karachi: {
@@ -45,7 +45,7 @@ const CITIES = {
       { question: "What is the price of ChatGPT Plus in Karachi?", answer: "Available at low wholesale USD pricing with full warranty." },
       { question: "Can I pay using EasyPaisa in Karachi?", answer: "Yes, you can easily pay via EasyPaisa, JazzCash, or bank transfer." },
       { question: "Is digital delivery instant?", answer: "Yes, fast digital fulfillment within 15 minutes." },
-      { question: "Which tools are in stock?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini Pro, VPNs, and 15+ premium tools." },
+      { question: "Which tools are in stock?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini Pro, Figma Pro, and 15+ premium tools." },
     ],
   },
   islamabad: {
@@ -60,7 +60,7 @@ const CITIES = {
       { question: "What is the price of ChatGPT Plus?", answer: "Offered at discounted USD prices with instant replacement warranty." },
       { question: "How to buy using local payment methods?", answer: "Message on WhatsApp, choose your tool, pay via mobile wallet or bank, and get access." },
       { question: "Is delivery guaranteed same-day?", answer: "Yes! Most orders are fulfilled within 15 minutes." },
-      { question: "What tools can I purchase?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini Pro, VPNs, Miro, and Office 365." },
+      { question: "What tools can I purchase?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini Pro, Figma Pro, Miro, and Office 365." },
     ],
   },
   faisalabad: {
@@ -73,7 +73,7 @@ const CITIES = {
     faqs: [
       { question: "How are tools delivered in Faisalabad?", answer: "Delivered digitally via WhatsApp within 5–15 minutes." },
       { question: "How can I purchase with EasyPaisa?", answer: "Message our official WhatsApp number, send payment screenshot, and get activated." },
-      { question: "Which subscriptions are supported?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini Pro, VPNs, and 15+ AI tools." },
+      { question: "Which subscriptions are supported?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini Pro, Figma Pro, and 15+ AI tools." },
     ],
   },
   rawalpindi: {
@@ -85,7 +85,7 @@ const CITIES = {
     paymentNote: "Accepted payment methods include JazzCash, EasyPaisa, and bank transfer.",
     faqs: [
       { question: "How quickly do I get account access?", answer: "Digital delivery on WhatsApp in 5–15 minutes." },
-      { question: "What tools are available in Rawalpindi?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini Pro, VPN, and 15+ tools." },
+      { question: "What tools are available in Rawalpindi?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini Pro, Office 365, and 15+ tools." },
     ],
   },
   peshawar: {
@@ -97,7 +97,7 @@ const CITIES = {
     paymentNote: "Pay easily using JazzCash, EasyPaisa, and online banking.",
     faqs: [
       { question: "How to order AI tools in Peshawar?", answer: "Order via WhatsApp for fast 5–15 minute credential delivery." },
-      { question: "Which tools are available?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini, VPNs, and productivity suites." },
+      { question: "Which tools are available?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini, Figma Pro, and productivity suites." },
     ],
   },
   multan: {
@@ -109,7 +109,7 @@ const CITIES = {
     paymentNote: "JazzCash, EasyPaisa, and direct bank transfers accepted with transparent rates.",
     faqs: [
       { question: "How to purchase in Multan?", answer: "Order via WhatsApp for instant delivery in 5–15 minutes." },
-      { question: "Which AI tools are in stock?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini, VPN, and 15+ tools." },
+      { question: "Which AI tools are in stock?", answer: "ChatGPT Plus, Canva Pro, CapCut Pro, Gemini, Office 365, and 15+ tools." },
     ],
   },
 };
@@ -189,7 +189,7 @@ export default function CitySeoPage() {
             {cityData.headline}
           </h1>
           <p className="mt-4 text-sm sm:text-base text-slate-400 leading-relaxed">
-            Get instant WhatsApp activation for ChatGPT Plus, Canva Pro, Veo 3, CapCut Pro, and VPNs in {cityData.name}. Pay hassle-free with EasyPaisa, JazzCash, or local bank transfers.
+            Get instant WhatsApp activation for ChatGPT Plus, Canva Pro, Veo 3, CapCut Pro, and Office 365 in {cityData.name}. Pay hassle-free with EasyPaisa, JazzCash, or local bank transfers.
           </p>
         </div>
 
